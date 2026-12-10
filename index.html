@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad - AlacenaRPG</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+    h1, h2 { color: #1b4332; }
+    .box {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad de AlacenaRPG</h1>
+  <p><strong>Última actualización:</strong> Diciembre de 2026</p>
+
+  <div class="box">
+    <h2>1. Información que recopilamos</h2>
+    <p><strong>AlacenaRPG</strong> recopila únicamente la información necesaria para el funcionamiento de la aplicación:</p>
+    <ul>
+      <li><strong>Datos de cuenta:</strong> Correo electrónico y nombre de usuario para autenticación mediante Firebase Authentication.</li>
+      <li><strong>Datos de la aplicación:</strong> Inventario doméstico, misiones de compra, pergaminos, gremios compartidos y progreso del perfil (nivel, experiencia, clase y mascotas), almacenados en Google Cloud Firestore.</li>
+      <li><strong>Cámara:</strong> Se solicita acceso a la cámara únicamente bajo demanda del usuario para escanear códigos de barras (EAN-13/UPC). El procesamiento se realiza de forma local en el dispositivo mediante Google ML Kit; no se almacenan ni envían fotografías ni videos a servidores externos.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>2. Uso de la información y servicios de terceros</h2>
+    <p>Los datos se utilizan exclusivamente para sincronizar tu inventario y progreso entre dispositivos y miembros de tu gremio. La aplicación utiliza los siguientes servicios de terceros:</p>
+    <ul>
+      <li><strong>Google Firebase (Authentication y Cloud Firestore):</strong> Para gestión segura de sesiones y almacenamiento en la nube con cifrado en tránsito.</li>
+      <li><strong>Open Food Facts API:</strong> Se envía únicamente el número de código de barras escaneado para consultar el nombre y categoría del producto.</li>
+    </ul>
+    <p>No vendemos, alquilamos ni compartimos tus datos personales con terceros con fines publicitarios.</p>
+  </div>
+
+  <div class="box" id="eliminar-cuenta">
+    <h2>3. Eliminación de cuenta y datos</h2>
+    <p>Puedes eliminar tu cuenta y todos los datos asociados a tu perfil en cualquier momento de dos maneras:</p>
+    <ol>
+      <li><strong>Desde la aplicación:</strong> Abre <em>AlacenaRPG</em> → ve a tu <strong>Ficha de Personaje (Perfil)</strong> → toca el ícono de <strong>Editar Perfil</strong> → selecciona <strong>Eliminar cuenta</strong> y confirma la acción.</li>
+      <li><strong>Por correo electrónico:</strong> Envía una solicitud desde tu correo registrado a <a href="mailto:luisgarcar.93@gmail.com">luisgarcar.93@gmail.com</a> con el asunto <em>"Eliminar cuenta AlacenaRPG"</em>. Tu cuenta y datos de perfil en Firebase serán eliminados en un plazo máximo de 7 días hábiles.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>4. Contacto</h2>
+    <p>Si tienes dudas sobre esta política de privacidad, escríbenos a: <a href="mailto:luisgarcar.93@gmail.com">luisgarcar.93@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
